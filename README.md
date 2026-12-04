@@ -25,4 +25,4 @@ Este repositorio contiene ejercicios prácticos desarrollados en Java para apren
 - `peek()`: consultar el primer elemento.
 
 
-Benjamin Rosales R. 4F
+Benjamin Rosales R 4F
